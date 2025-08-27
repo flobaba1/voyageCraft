@@ -5,7 +5,11 @@ import Cards from '../components/Cards'
 function Home() {
   return (
     <>
-    <Cards />
+   
+    <div>
+       {/* <Cards /> */}
+      {/* <img src=".../image.png" className="img-thumbnail" alt="rock"/> */}
+      </div>
     </>
     
   )
